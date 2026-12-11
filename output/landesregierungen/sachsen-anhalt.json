@@ -1,56 +1,56 @@
 [
   {
     "amt": "Ministerpräsident, Staatskanzlei",
-    "name": "Sven Schulze",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2024-08-21_Event%2C_CDU%2C_Wahlkampf_mit_Friedrich_Merz_in_Erfurt_2024_STP_3079_by_Stepro.jpg/500px-2024-08-21_Event%2C_CDU%2C_Wahlkampf_mit_Friedrich_Merz_in_Erfurt_2024_STP_3079_by_Stepro.jpg",
-    "party": "CDU"
+    "name": "Ulrich Siegmund",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg/500px-%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg",
+    "party": "AfD"
   },
   {
-    "amt": "Minister für Wissenschaft, Energie, Klimaschutz und Umwelt (gleichzeitig: Erster Stellvertreter des Ministerpräsidenten)",
-    "name": "Armin Willingmann",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2018-09_Tierparkfest_07_Armin_Willingmann.jpg/500px-2018-09_Tierparkfest_07_Armin_Willingmann.jpg",
-    "party": "SPD"
+    "amt": "Minister für Inneres und Heimat (gleichzeitig: Erster Stellvertreter des Ministerpräsidenten)",
+    "name": "Matthias Büttner",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Matthias_B%C3%BCttner_AfD.jpg/500px-Matthias_B%C3%BCttner_AfD.jpg",
+    "party": "AfD"
   },
   {
-    "amt": "Ministerin für Infrastruktur und Digitales (gleichzeitig: Zweite Stellvertreterin des Ministerpräsidenten)",
-    "name": "Lydia Hüskens",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lydia-H%C3%BCskens-MdL-Portrait.jpg/500px-Lydia-H%C3%BCskens-MdL-Portrait.jpg",
-    "party": "FDP"
-  },
-  {
-    "amt": "Staatsminister und Chef der Staatskanzlei",
-    "name": "Rainer Robra",
+    "amt": "Minister für Bundes- und Europaangelegenheiten und Chef der Staatskanzlei",
+    "name": "Laurens Nothdurft",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
-    "party": "CDU"
+    "party": "AfD"
   },
   {
-    "amt": "Minister für Bildung (gleichzeitig: Minister für Kultur)",
-    "name": "Jan Riedel",
+    "amt": "Minister für Bildung, Kultur und Wissenschaft (gleichzeitig: Zweiter Stellvertreter des Ministerpräsidenten)",
+    "name": "Martin Reichardt",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Martin_Reichardt.jpg/500px-Martin_Reichardt.jpg",
+    "party": "AfD"
+  },
+  {
+    "amt": "Minister für Landwirtschaft und Umwelt",
+    "name": "Michael Beleites",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/MichaelBeleites-1053.jpg/500px-MichaelBeleites-1053.jpg",
+    "party": "parteilos"
+  },
+  {
+    "amt": "Minister für Justiz",
+    "name": "Bennet Brämer",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
-    "party": "CDU"
+    "party": "AfD"
   },
   {
-    "amt": "Ministerin für Arbeit, Soziales, Gesundheit und Gleichstellung",
-    "name": "Petra Grimm-Benne",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petra_Grimm-Benne_2281.jpg/500px-Petra_Grimm-Benne_2281.jpg",
-    "party": "SPD"
+    "amt": "Minister für Finanzen und Wirtschaft",
+    "name": "Peter Kurth",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Peter_Kurth_20090814_4843.jpg/500px-Peter_Kurth_20090814_4843.jpg",
+    "party": "parteilos"
   },
   {
-    "amt": "Ministerin für Inneres und Sport",
-    "name": "Tamara Zieschang",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2023-05-28_Motorsport%2C_DTM%2C_Oschersleben_1DX_5400_by_Stepro.jpg/500px-2023-05-28_Motorsport%2C_DTM%2C_Oschersleben_1DX_5400_by_Stepro.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Minister der Finanzen (gleichzeitig: Minister für Wirtschaft, Tourismus, Landwirtschaft und Forsten)",
-    "name": "Michael Richter",
+    "amt": "Minister für Familie, Gesundheit und Soziales",
+    "name": "Gordon Köhler",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
-    "party": "CDU"
+    "party": "AfD"
   },
   {
-    "amt": "Ministerin für Justiz und Verbraucherschutz",
-    "name": "Franziska Weidinger",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Silver_-_replace_this_image_female.svg/500px-Silver_-_replace_this_image_female.svg",
-    "party": "CDU"
+    "amt": "Minister für Landesentwicklung, Energie und Digitales",
+    "name": "René Meiß",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
+    "party": "AfD"
   }
 ]
