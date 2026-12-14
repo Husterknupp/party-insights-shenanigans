@@ -119,16 +119,18 @@ let findRelevantTable = html => {
     "Senat",
   ]
 
+  // A heading can match without a table below it
+  // (eg, "Veränderung gegenüber vorangegangenen Kabinett"), so try the next option.
   let maybeResult = options->Array.findMap(o => {
     let found = loadedCheerio(None, StringSelector(`h2:contains("${o}")`))
-    if found->CheerioFacade.getLength !== 0 {
-      Console.log(`found table '${found->CheerioFacade.getTextFromQueriedCheerio}'`)
+    let table =
       found
       ->CheerioFacade.getParent
       ->CheerioFacade.getNextAll(Some("table"))
       ->CheerioFacade.getFirst
-      ->CheerioFacade.getHtml
-      ->Some
+    if table->CheerioFacade.getLength !== 0 {
+      Console.log(`found table '${found->CheerioFacade.getTextFromQueriedCheerio}'`)
+      table->CheerioFacade.getHtml->Some
     } else {
       None
     }
