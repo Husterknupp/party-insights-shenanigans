@@ -79,10 +79,10 @@ Sachsen:
 * Profilbild: ![Michael Kretschmer](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Michael_Kretschmer-v2_Pawel-Sosnowski_-_Querformat_%28cropped%29.jpg/500px-Michael_Kretschmer-v2_Pawel-Sosnowski_-_Querformat_%28cropped%29.jpg)
 
 Sachsen-Anhalt:
-* Name: Sven Schulze
-* Partei: CDU
-* Kabinett: https://de.wikipedia.org/wiki/Kabinett_Schulze
-* Profilbild: ![Sven Schulze](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2024-08-21_Event%2C_CDU%2C_Wahlkampf_mit_Friedrich_Merz_in_Erfurt_2024_STP_3079_by_Stepro.jpg/500px-2024-08-21_Event%2C_CDU%2C_Wahlkampf_mit_Friedrich_Merz_in_Erfurt_2024_STP_3079_by_Stepro.jpg)
+* Name: Ulrich Siegmund
+* Partei: AfD
+* Kabinett: https://de.wikipedia.org/wiki/Kabinett_Siegmund
+* Profilbild: ![Ulrich Siegmund](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg/500px-%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg)
 
 Schleswig-Holstein:
 * Name: Daniel Günther

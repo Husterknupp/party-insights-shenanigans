@@ -51,6 +51,6 @@ Minister für Infrastruktur und Landesplanung:
 * Profilbild: ![Robert Crumbach](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93044.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93044.jpg)
 
 Chefin der Staatskanzlei:
-* Name: Kathrin Schneider
+* Name: Katrin Lange
 * Partei: SPD
-* Profilbild: ![Kathrin Schneider](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93083.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93083.jpg)
+* Profilbild: ![Katrin Lange](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93022.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93022.jpg)
