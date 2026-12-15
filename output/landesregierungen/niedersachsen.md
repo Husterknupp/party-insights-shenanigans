@@ -3,7 +3,7 @@
 Ministerpräsident, Staatskanzlei:
 * Name: Olaf Lies
 * Partei: SPD
-* Profilbild: ![Olaf Lies](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Olaf_Lies_%282023%29_%28cropped_3x4%29.jpg/500px-Olaf_Lies_%282023%29_%28cropped_3x4%29.jpg)
+* Profilbild: ![Olaf Lies](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Visit_of_Olaf_Lies%2C_Minister-President_of_Lower_Saxony%2C_to_the_EC_%28P-068903-00-07%29_%28cropped%29.jpg/500px-Visit_of_Olaf_Lies%2C_Minister-President_of_Lower_Saxony%2C_to_the_EC_%28P-068903-00-07%29_%28cropped%29.jpg)
 
 Kultus (gleichzeitig: Stellvertreterin des Ministerpräsidenten):
 * Name: Julia Hamburg

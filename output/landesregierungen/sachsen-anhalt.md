@@ -10,15 +10,15 @@ Minister für Inneres und Heimat (gleichzeitig: Erster Stellvertreter des Minist
 * Partei: AfD
 * Profilbild: ![Matthias Büttner](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Matthias_B%C3%BCttner_AfD.jpg/500px-Matthias_B%C3%BCttner_AfD.jpg)
 
-Minister für Bundes- und Europaangelegenheiten und Chef der Staatskanzlei:
-* Name: Laurens Nothdurft
-* Partei: AfD
-* Profilbild: *Kein Bild verfügbar*
-
 Minister für Bildung, Kultur und Wissenschaft (gleichzeitig: Zweiter Stellvertreter des Ministerpräsidenten):
 * Name: Martin Reichardt
 * Partei: AfD
 * Profilbild: ![Martin Reichardt](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Martin_Reichardt.jpg/500px-Martin_Reichardt.jpg)
+
+Minister für Bundes- und Europaangelegenheiten und Chef der Staatskanzlei:
+* Name: Laurens Nothdurft
+* Partei: AfD
+* Profilbild: *Kein Bild verfügbar*
 
 Minister für Landwirtschaft und Umwelt:
 * Name: Michael Beleites
