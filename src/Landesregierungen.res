@@ -207,8 +207,6 @@ let fetchAndPrepareTableData = async bundesland => {
   (cabinetName, cells)
 }
 
-@send external localeCompare: (string, string) => float = "localeCompare"
-
 /**
   Sorts by `amt` (same as bundesregierung.js).
 
@@ -217,7 +215,7 @@ let fetchAndPrepareTableData = async bundesland => {
    as a diff in `output/` (see PR #94).
  */
 let sortPoliticians = (politicians: array<politician>): array<politician> => {
-  politicians->Array.toSorted((a, b) => localeCompare(a.amt, b.amt))
+  politicians->Array.toSorted((a, b) => String.localeCompare(a.amt, b.amt))
 }
 
 let _extract = async (bundesland: ministerpraesident) => {
