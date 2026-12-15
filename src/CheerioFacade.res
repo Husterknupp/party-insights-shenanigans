@@ -69,7 +69,8 @@ type rec queriedCheerio = {
   "first": unit => queriedCheerio,
   "text": unit => string,
   "contents": unit => queriedCheerio,
-  "html": unit => string,
+  // inner HTML of the first element; `null` if the selection is empty
+  "html": unit => Nullable.t<string>,
   // This seems to be jquery API--not sure how this ends up in the domhandler API
   "attr": string => Nullable.t<string>,
 }
@@ -197,6 +198,11 @@ let getNextAll: (queriedCheerio, option<string>) => queriedCheerio = (element, m
 let getFirst: queriedCheerio => queriedCheerio = element => {
   element["first"]()
 }
-let getHtml: queriedCheerio => string = queriedCheerio => {
-  queriedCheerio["html"]()
+/**
+  Inner HTML (without the element's own tag) of the first element of the selection.
+
+  Returns `None` if the selection is empty (cheerio returns `null` then).
+ */
+let getHtml: queriedCheerio => option<string> = queriedCheerio => {
+  queriedCheerio["html"]()->Nullable.toOption
 }

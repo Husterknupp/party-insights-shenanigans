@@ -123,17 +123,16 @@ let findRelevantTable = html => {
   // (eg, "Veränderung gegenüber vorangegangenen Kabinett"), so try the next option.
   let maybeResult = options->Array.findMap(o => {
     let found = loadedCheerio(None, StringSelector(`h2:contains("${o}")`))
-    let table =
+    let maybeTableHtml =
       found
       ->CheerioFacade.getParent
       ->CheerioFacade.getNextAll(Some("table"))
       ->CheerioFacade.getFirst
-    if table->CheerioFacade.getLength !== 0 {
+      ->CheerioFacade.getHtml
+    maybeTableHtml->Option.map(tableHtml => {
       Console.log(`found table '${found->CheerioFacade.getTextFromQueriedCheerio}'`)
-      table->CheerioFacade.getHtml->Some
-    } else {
-      None
-    }
+      tableHtml
+    })
   })
 
   switch maybeResult {
