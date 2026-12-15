@@ -210,21 +210,14 @@ let fetchAndPrepareTableData = async bundesland => {
 @send external localeCompare: (string, string) => float = "localeCompare"
 
 /**
-  Sorts by `amt`, then by `name` (same idea as bundesregierung.js, which sorts by `amt`).
+  Sorts by `amt` (same as bundesregierung.js).
 
   Rationale: Without sorting, the output follows the row order of the Wikipedia table.
    Wikipedia editors move rows around without changing any data, which then shows up
    as a diff in `output/` (see PR #94).
  */
 let sortPoliticians = (politicians: array<politician>): array<politician> => {
-  politicians->Array.toSorted((a, b) => {
-    let byAmt = localeCompare(a.amt, b.amt)
-    if byAmt !== 0. {
-      byAmt
-    } else {
-      localeCompare(a.name, b.name)
-    }
-  })
+  politicians->Array.toSorted((a, b) => localeCompare(a.amt, b.amt))
 }
 
 let _extract = async (bundesland: ministerpraesident) => {

@@ -41,14 +41,6 @@ describe("sortPoliticians", () => {
     expect(sortPoliticians(after)).toEqual(sortPoliticians(before));
   });
 
-  test("breaks ties on the same amt by name", () => {
-    const first = politician("Staatsminister", "Anna A");
-    const second = politician("Staatsminister", "Zoe Z");
-
-    expect(sortPoliticians([second, first])).toEqual([first, second]);
-    expect(sortPoliticians([first, second])).toEqual([first, second]);
-  });
-
   test("does not mutate the input array", () => {
     const input = [zweiterStv, bildung];
 
