@@ -1,4 +1,4 @@
-import { loadCheerio, getParentExn } from "./CheerioFacade.res.mjs";
+import { loadCheerio, getParentExn, getHtml } from "./CheerioFacade.res.mjs";
 
 /**
  * This test suite explores the difference between queriedCheerio and cheerioElement
@@ -268,5 +268,34 @@ describe("CheerioFacade: queriedCheerio vs cheerioElement", () => {
 
     const htmlContent = divNode.html();
     expect(htmlContent).toBe("");
+  });
+
+  test("queriedCheerio.html() returns null (not an empty string) if the selection is empty", () => {
+    const $ = loadCheerio(html);
+
+    expect($("table").length).toBe(0);
+    expect($("table").html()).toBeNull();
+  });
+
+  // ReScript represents `Some(x)` as `x` and `None` as `undefined`
+  describe("getHtml", () => {
+    test("returns the inner HTML of the first element of the selection", () => {
+      const $ = loadCheerio(html);
+
+      expect(getHtml($("p"))).toBe("Hello <span>world</span>");
+    });
+
+    test("returns Some(\"\") for an existing element without content", () => {
+      const $ = loadCheerio("<table></table>");
+
+      expect(getHtml($("table"))).toBe("");
+    });
+
+    test("returns None if the selection is empty", () => {
+      const $ = loadCheerio(html);
+
+      expect(getHtml($("table"))).toBeUndefined();
+      expect(getHtml($("p").nextAll("table").first())).toBeUndefined();
+    });
   });
 });
