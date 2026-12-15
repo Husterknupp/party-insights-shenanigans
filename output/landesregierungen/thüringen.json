@@ -1,33 +1,21 @@
 [
   {
-    "amt": "Ministerpräsident",
-    "name": "Mario Voigt",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2025-09-16_Event%2C_80._Deutscher_F%C3%BCrsorgetag_STP_6643_%28Mario_Voigt%29.jpg/500px-2025-09-16_Event%2C_80._Deutscher_F%C3%BCrsorgetag_STP_6643_%28Mario_Voigt%29.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Stellvertretende Ministerpräsidentin, Finanzministerin",
-    "name": "Katja Wolf",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2024-08-19_Event%2C_Th%C3%BCringer_Wahlkampftour-Start_des_BSW_in_Eisenach_STP_3008_by_Stepro.jpg/500px-2024-08-19_Event%2C_Th%C3%BCringer_Wahlkampftour-Start_des_BSW_in_Eisenach_STP_3008_by_Stepro.jpg",
-    "party": "Thüringen gerecht"
-  },
-  {
-    "amt": "Zweiter Stellvertretender Ministerpräsident, Minister für Inneres, Kommunales und Landesentwicklung",
-    "name": "Georg Maier",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2024-09-01_Politik%2C_Landtagswahl_Th%C3%BCringen_STP_4375_by_Stepro.jpg/500px-2024-09-01_Politik%2C_Landtagswahl_Th%C3%BCringen_STP_4375_by_Stepro.jpg",
-    "party": "SPD"
-  },
-  {
     "amt": "Chef der StaatskanzleiMinister für Bundes- und Europaangelegenheiten, Sport und Ehrenamt",
     "name": "Stefan Gruhner",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Stefan_Gruhner_CDU.jpg/500px-Stefan_Gruhner_CDU.jpg",
     "party": "CDU"
   },
   {
-    "amt": "Ministerin für Wirtschaft, Landwirtschaft und Ländlichen Raum",
-    "name": "Colette Boos-John",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2026-02-04_Th%C3%BCringer_Landtag_STP_6808-2.jpg/500px-2026-02-04_Th%C3%BCringer_Landtag_STP_6808-2.jpg",
+    "amt": "Minister für Bildung, Wissenschaft und Kultur",
+    "name": "Christian Tischner",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2026-01-18_FIS_Cross-Country_World_Cup_Oberhof_2026_%E2%80%93_Men%27s_10_km_Interval_Start_Classic_by_Sandro_Halank%E2%80%93268.jpg/500px-2026-01-18_FIS_Cross-Country_World_Cup_Oberhof_2026_%E2%80%93_Men%27s_10_km_Interval_Start_Classic_by_Sandro_Halank%E2%80%93268.jpg",
     "party": "CDU"
+  },
+  {
+    "amt": "Minister für Digitales und Infrastruktur",
+    "name": "Steffen Schütz",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2024-11-22_Politik%2C_Vorstellung_Regierungsvertrag_%28Koalitionsvertrag%29_Th%C3%BCringen_zwischen_CDU%2C_BSW_und_SPD_STP_1291.jpg/500px-2024-11-22_Politik%2C_Vorstellung_Regierungsvertrag_%28Koalitionsvertrag%29_Th%C3%BCringen_zwischen_CDU%2C_BSW_und_SPD_STP_1291.jpg",
+    "party": "Thüringen gerecht"
   },
   {
     "amt": "Minister für Umwelt, Energie, Naturschutz und Forsten",
@@ -48,15 +36,27 @@
     "party": "SPD"
   },
   {
-    "amt": "Minister für Digitales und Infrastruktur",
-    "name": "Steffen Schütz",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2024-11-22_Politik%2C_Vorstellung_Regierungsvertrag_%28Koalitionsvertrag%29_Th%C3%BCringen_zwischen_CDU%2C_BSW_und_SPD_STP_1291.jpg/500px-2024-11-22_Politik%2C_Vorstellung_Regierungsvertrag_%28Koalitionsvertrag%29_Th%C3%BCringen_zwischen_CDU%2C_BSW_und_SPD_STP_1291.jpg",
+    "amt": "Ministerin für Wirtschaft, Landwirtschaft und Ländlichen Raum",
+    "name": "Colette Boos-John",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2026-02-04_Th%C3%BCringer_Landtag_STP_6808-2.jpg/500px-2026-02-04_Th%C3%BCringer_Landtag_STP_6808-2.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Ministerpräsident",
+    "name": "Mario Voigt",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2025-09-16_Event%2C_80._Deutscher_F%C3%BCrsorgetag_STP_6643_%28Mario_Voigt%29.jpg/500px-2025-09-16_Event%2C_80._Deutscher_F%C3%BCrsorgetag_STP_6643_%28Mario_Voigt%29.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Stellvertretende Ministerpräsidentin, Finanzministerin",
+    "name": "Katja Wolf",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2024-08-19_Event%2C_Th%C3%BCringer_Wahlkampftour-Start_des_BSW_in_Eisenach_STP_3008_by_Stepro.jpg/500px-2024-08-19_Event%2C_Th%C3%BCringer_Wahlkampftour-Start_des_BSW_in_Eisenach_STP_3008_by_Stepro.jpg",
     "party": "Thüringen gerecht"
   },
   {
-    "amt": "Minister für Bildung, Wissenschaft und Kultur",
-    "name": "Christian Tischner",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2026-01-18_FIS_Cross-Country_World_Cup_Oberhof_2026_%E2%80%93_Men%27s_10_km_Interval_Start_Classic_by_Sandro_Halank%E2%80%93268.jpg/500px-2026-01-18_FIS_Cross-Country_World_Cup_Oberhof_2026_%E2%80%93_Men%27s_10_km_Interval_Start_Classic_by_Sandro_Halank%E2%80%93268.jpg",
-    "party": "CDU"
+    "amt": "Zweiter Stellvertretender Ministerpräsident, Minister für Inneres, Kommunales und Landesentwicklung",
+    "name": "Georg Maier",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2024-09-01_Politik%2C_Landtagswahl_Th%C3%BCringen_STP_4375_by_Stepro.jpg/500px-2024-09-01_Politik%2C_Landtagswahl_Th%C3%BCringen_STP_4375_by_Stepro.jpg",
+    "party": "SPD"
   }
 ]

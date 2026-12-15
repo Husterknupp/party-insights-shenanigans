@@ -1,19 +1,24 @@
 # Hessen - Kabinett Rhein II
 
-Ministerpräsident, Staatskanzlei:
-* Name: Boris Rhein
-* Partei: CDU
-* Profilbild: ![Boris Rhein](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BORIS-RHEIN-4363.jpg/500px-BORIS-RHEIN-4363.jpg)
-
-Wirtschaft, Energie, Verkehr, Wohnen und ländlicher Raum (gleichzeitig: Stellvertreter des Ministerpräsidenten):
-* Name: Kaweh Mansoori
+Arbeit, Integration, Jugend und Soziales:
+* Name: Heike Hofmann
 * Partei: SPD
-* Profilbild: ![Kaweh Mansoori](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kaweh_Mansoori_%282021%29.jpg/500px-Kaweh_Mansoori_%282021%29.jpg)
+* Profilbild: ![Heike Hofmann](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg/500px-Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg)
 
 Bundes- und Europaangelegenheiten, Internationales und Entbürokratisierung in der Staatskanzlei:
 * Name: Manfred Pentz
 * Partei: CDU
 * Profilbild: ![Manfred Pentz](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/M-pentz.jpg/500px-M-pentz.jpg)
+
+Digitalisierung und Innovation:
+* Name: Kristina Sinemus
+* Partei: CDU
+* Profilbild: ![Kristina Sinemus](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kristina_Sinemus_%282022%29.jpg/500px-Kristina_Sinemus_%282022%29.jpg)
+
+Familie, Senioren, Sport, Gesundheit und Pflege:
+* Name: Diana Stolz
+* Partei: CDU
+* Profilbild: ![Diana Stolz](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/WP_Diana_Stolz_2024.jpg/500px-WP_Diana_Stolz_2024.jpg)
 
 Finanzen:
 * Name: Ralph Alexander Lorz
@@ -35,25 +40,20 @@ Kultus, Bildung und Chancen:
 * Partei: CDU
 * Profilbild: ![Armin Schwarz](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/0303R-Armin_Schwarz%2C_CDU.jpg/500px-0303R-Armin_Schwarz%2C_CDU.jpg)
 
-Familie, Senioren, Sport, Gesundheit und Pflege:
-* Name: Diana Stolz
-* Partei: CDU
-* Profilbild: ![Diana Stolz](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/WP_Diana_Stolz_2024.jpg/500px-WP_Diana_Stolz_2024.jpg)
-
-Digitalisierung und Innovation:
-* Name: Kristina Sinemus
-* Partei: CDU
-* Profilbild: ![Kristina Sinemus](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kristina_Sinemus_%282022%29.jpg/500px-Kristina_Sinemus_%282022%29.jpg)
-
 Landwirtschaft und Umwelt, Weinbau, Forsten, Jagd und Heimat:
 * Name: Ingmar Jung
 * Partei: CDU
 * Profilbild: ![Ingmar Jung](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/0761R-CDU%2C_Ingmar_Jung.jpg/500px-0761R-CDU%2C_Ingmar_Jung.jpg)
 
-Arbeit, Integration, Jugend und Soziales:
-* Name: Heike Hofmann
+Ministerpräsident, Staatskanzlei:
+* Name: Boris Rhein
+* Partei: CDU
+* Profilbild: ![Boris Rhein](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BORIS-RHEIN-4363.jpg/500px-BORIS-RHEIN-4363.jpg)
+
+Wirtschaft, Energie, Verkehr, Wohnen und ländlicher Raum (gleichzeitig: Stellvertreter des Ministerpräsidenten):
+* Name: Kaweh Mansoori
 * Partei: SPD
-* Profilbild: ![Heike Hofmann](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg/500px-Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg)
+* Profilbild: ![Kaweh Mansoori](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kaweh_Mansoori_%282021%29.jpg/500px-Kaweh_Mansoori_%282021%29.jpg)
 
 Wissenschaft und Forschung, Kunst und Kultur:
 * Name: Timon Gremmels

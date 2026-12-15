@@ -1,20 +1,26 @@
 [
   {
-    "amt": "Ministerpräsident, Staatskanzlei",
-    "name": "Boris Rhein",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BORIS-RHEIN-4363.jpg/500px-BORIS-RHEIN-4363.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Wirtschaft, Energie, Verkehr, Wohnen und ländlicher Raum (gleichzeitig: Stellvertreter des Ministerpräsidenten)",
-    "name": "Kaweh Mansoori",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kaweh_Mansoori_%282021%29.jpg/500px-Kaweh_Mansoori_%282021%29.jpg",
+    "amt": "Arbeit, Integration, Jugend und Soziales",
+    "name": "Heike Hofmann",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg/500px-Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg",
     "party": "SPD"
   },
   {
     "amt": "Bundes- und Europaangelegenheiten, Internationales und Entbürokratisierung in der Staatskanzlei",
     "name": "Manfred Pentz",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/M-pentz.jpg/500px-M-pentz.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Digitalisierung und Innovation",
+    "name": "Kristina Sinemus",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kristina_Sinemus_%282022%29.jpg/500px-Kristina_Sinemus_%282022%29.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Familie, Senioren, Sport, Gesundheit und Pflege",
+    "name": "Diana Stolz",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/WP_Diana_Stolz_2024.jpg/500px-WP_Diana_Stolz_2024.jpg",
     "party": "CDU"
   },
   {
@@ -42,27 +48,21 @@
     "party": "CDU"
   },
   {
-    "amt": "Familie, Senioren, Sport, Gesundheit und Pflege",
-    "name": "Diana Stolz",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/WP_Diana_Stolz_2024.jpg/500px-WP_Diana_Stolz_2024.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Digitalisierung und Innovation",
-    "name": "Kristina Sinemus",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kristina_Sinemus_%282022%29.jpg/500px-Kristina_Sinemus_%282022%29.jpg",
-    "party": "CDU"
-  },
-  {
     "amt": "Landwirtschaft und Umwelt, Weinbau, Forsten, Jagd und Heimat",
     "name": "Ingmar Jung",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/0761R-CDU%2C_Ingmar_Jung.jpg/500px-0761R-CDU%2C_Ingmar_Jung.jpg",
     "party": "CDU"
   },
   {
-    "amt": "Arbeit, Integration, Jugend und Soziales",
-    "name": "Heike Hofmann",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg/500px-Hofmann%2C_Heike_%28SPD-Fraktion_Hessen%2C_Christof_Mattes%29_%28cropped%29.jpg",
+    "amt": "Ministerpräsident, Staatskanzlei",
+    "name": "Boris Rhein",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BORIS-RHEIN-4363.jpg/500px-BORIS-RHEIN-4363.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Wirtschaft, Energie, Verkehr, Wohnen und ländlicher Raum (gleichzeitig: Stellvertreter des Ministerpräsidenten)",
+    "name": "Kaweh Mansoori",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kaweh_Mansoori_%282021%29.jpg/500px-Kaweh_Mansoori_%282021%29.jpg",
     "party": "SPD"
   },
   {

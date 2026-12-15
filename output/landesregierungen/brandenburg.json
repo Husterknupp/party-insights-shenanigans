@@ -1,8 +1,20 @@
 [
   {
-    "amt": "Ministerpräsident, Staatskanzlei",
-    "name": "Dietmar Woidke",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2017-03-19_Dietmar_Woidke_SPD_Parteitag_by_Olaf_Kosinsky-1.jpg/500px-2017-03-19_Dietmar_Woidke_SPD_Parteitag_by_Olaf_Kosinsky-1.jpg",
+    "amt": "Chefin der Staatskanzlei",
+    "name": "Katrin Lange",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93022.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93022.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Minister der Finanzen",
+    "name": "Daniel Keller",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93082.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93082.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Minister der Justiz und für Digitalisierung",
+    "name": "Benjamin Grimm",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93077.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93077.jpg",
     "party": "SPD"
   },
   {
@@ -12,33 +24,9 @@
     "party": "CDU"
   },
   {
-    "amt": "Minister der Finanzen",
-    "name": "Daniel Keller",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93082.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93082.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Ministerin für Wirtschaft, Energie, Klimaschutz und Europa",
-    "name": "Martina Klement",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2024-12-05_Sitzung_des_Abgeordnetenhauses_von_Berlin_by_Sandro_Halank%E2%80%93057.jpg/500px-2024-12-05_Sitzung_des_Abgeordnetenhauses_von_Berlin_by_Sandro_Halank%E2%80%93057.jpg",
-    "party": "CSU"
-  },
-  {
     "amt": "Minister für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt",
     "name": "René Wilke",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/16-03-10-Ren%C3%A9-Wilke_RR27134.jpg/500px-16-03-10-Ren%C3%A9-Wilke_RR27134.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Ministerin für Land- und Ernährungswirtschaft, Umwelt und Verbraucherschutz",
-    "name": "Hanka Mittelstädt",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93021.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93021.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Ministerin für Wissenschaft, Forschung und Kultur",
-    "name": "Manja Schüle",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93024.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93024.jpg",
     "party": "SPD"
   },
   {
@@ -48,21 +36,33 @@
     "party": "CDU"
   },
   {
-    "amt": "Minister der Justiz und für Digitalisierung",
-    "name": "Benjamin Grimm",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93077.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93077.jpg",
-    "party": "SPD"
-  },
-  {
     "amt": "Minister für Infrastruktur und Landesplanung",
     "name": "Robert Crumbach",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93044.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93044.jpg",
     "party": "SPD"
   },
   {
-    "amt": "Chefin der Staatskanzlei",
-    "name": "Katrin Lange",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93022.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93022.jpg",
+    "amt": "Ministerin für Land- und Ernährungswirtschaft, Umwelt und Verbraucherschutz",
+    "name": "Hanka Mittelstädt",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93021.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93021.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Ministerin für Wirtschaft, Energie, Klimaschutz und Europa",
+    "name": "Martina Klement",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2024-12-05_Sitzung_des_Abgeordnetenhauses_von_Berlin_by_Sandro_Halank%E2%80%93057.jpg/500px-2024-12-05_Sitzung_des_Abgeordnetenhauses_von_Berlin_by_Sandro_Halank%E2%80%93057.jpg",
+    "party": "CSU"
+  },
+  {
+    "amt": "Ministerin für Wissenschaft, Forschung und Kultur",
+    "name": "Manja Schüle",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93024.jpg/500px-2025-12-19_Sitzung_des_Landtages_Brandenburg_by_Sandro_Halank%E2%80%93024.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Ministerpräsident, Staatskanzlei",
+    "name": "Dietmar Woidke",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2017-03-19_Dietmar_Woidke_SPD_Parteitag_by_Olaf_Kosinsky-1.jpg/500px-2017-03-19_Dietmar_Woidke_SPD_Parteitag_by_Olaf_Kosinsky-1.jpg",
     "party": "SPD"
   }
 ]

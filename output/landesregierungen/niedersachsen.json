@@ -1,14 +1,20 @@
 [
   {
-    "amt": "Ministerpräsident, Staatskanzlei",
-    "name": "Olaf Lies",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Olaf_Lies_%282023%29_%28cropped_3x4%29.jpg/500px-Olaf_Lies_%282023%29_%28cropped_3x4%29.jpg",
+    "amt": "Ernährung, Landwirtschaft und Verbraucherschutz",
+    "name": "Miriam Staudte",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Staudte%2C_Miriam.jpg/500px-Staudte%2C_Miriam.jpg",
+    "party": "Bündnis 90/Die Grünen"
+  },
+  {
+    "amt": "Europa und Regionale Landesentwicklung in der Staatskanzlei",
+    "name": "Melanie Walter",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Silver_-_replace_this_image_female.svg/500px-Silver_-_replace_this_image_female.svg",
     "party": "SPD"
   },
   {
-    "amt": "Kultus (gleichzeitig: Stellvertreterin des Ministerpräsidenten)",
-    "name": "Julia Hamburg",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Hamburg%2C_Julia_Willie.jpg/500px-Hamburg%2C_Julia_Willie.jpg",
+    "amt": "Finanzen",
+    "name": "Gerald Heere",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/GeraldHeere.jpg/500px-GeraldHeere.jpg",
     "party": "Bündnis 90/Die Grünen"
   },
   {
@@ -18,33 +24,15 @@
     "party": "SPD"
   },
   {
-    "amt": "Wirtschaft, Verkehr und Bauen",
-    "name": "Grant Hendrik Tonne",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tonne%2C_Grant_Hendrik_crop.jpg/500px-Tonne%2C_Grant_Hendrik_crop.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Umwelt, Energie und Klimaschutz",
-    "name": "Christian Meyer",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Meyer%2C_Christian.jpg/500px-Meyer%2C_Christian.jpg",
+    "amt": "Kultus (gleichzeitig: Stellvertreterin des Ministerpräsidenten)",
+    "name": "Julia Hamburg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Hamburg%2C_Julia_Willie.jpg/500px-Hamburg%2C_Julia_Willie.jpg",
     "party": "Bündnis 90/Die Grünen"
   },
   {
-    "amt": "Finanzen",
-    "name": "Gerald Heere",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/GeraldHeere.jpg/500px-GeraldHeere.jpg",
-    "party": "Bündnis 90/Die Grünen"
-  },
-  {
-    "amt": "Ernährung, Landwirtschaft und Verbraucherschutz",
-    "name": "Miriam Staudte",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Staudte%2C_Miriam.jpg/500px-Staudte%2C_Miriam.jpg",
-    "party": "Bündnis 90/Die Grünen"
-  },
-  {
-    "amt": "Wissenschaft und Kultur",
-    "name": "Falko Mohrs",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Falko_Mohrs_%282021%29_cropped.jpg/500px-Falko_Mohrs_%282021%29_cropped.jpg",
+    "amt": "Ministerpräsident, Staatskanzlei",
+    "name": "Olaf Lies",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Visit_of_Olaf_Lies%2C_Minister-President_of_Lower_Saxony%2C_to_the_EC_%28P-068903-00-07%29_%28cropped%29.jpg/500px-Visit_of_Olaf_Lies%2C_Minister-President_of_Lower_Saxony%2C_to_the_EC_%28P-068903-00-07%29_%28cropped%29.jpg",
     "party": "SPD"
   },
   {
@@ -54,9 +42,21 @@
     "party": "SPD"
   },
   {
-    "amt": "Europa und Regionale Landesentwicklung in der Staatskanzlei",
-    "name": "Melanie Walter",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Silver_-_replace_this_image_female.svg/500px-Silver_-_replace_this_image_female.svg",
+    "amt": "Umwelt, Energie und Klimaschutz",
+    "name": "Christian Meyer",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Meyer%2C_Christian.jpg/500px-Meyer%2C_Christian.jpg",
+    "party": "Bündnis 90/Die Grünen"
+  },
+  {
+    "amt": "Wirtschaft, Verkehr und Bauen",
+    "name": "Grant Hendrik Tonne",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tonne%2C_Grant_Hendrik_crop.jpg/500px-Tonne%2C_Grant_Hendrik_crop.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Wissenschaft und Kultur",
+    "name": "Falko Mohrs",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Falko_Mohrs_%282021%29_cropped.jpg/500px-Falko_Mohrs_%282021%29_cropped.jpg",
     "party": "SPD"
   }
 ]

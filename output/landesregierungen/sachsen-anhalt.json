@@ -1,14 +1,8 @@
 [
   {
-    "amt": "Ministerpräsident, Staatskanzlei",
-    "name": "Ulrich Siegmund",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg/500px-%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg",
-    "party": "AfD"
-  },
-  {
-    "amt": "Minister für Inneres und Heimat (gleichzeitig: Erster Stellvertreter des Ministerpräsidenten)",
-    "name": "Matthias Büttner",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Matthias_B%C3%BCttner_AfD.jpg/500px-Matthias_B%C3%BCttner_AfD.jpg",
+    "amt": "Minister für Bildung, Kultur und Wissenschaft (gleichzeitig: Zweiter Stellvertreter des Ministerpräsidenten)",
+    "name": "Martin Reichardt",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Martin_Reichardt.jpg/500px-Martin_Reichardt.jpg",
     "party": "AfD"
   },
   {
@@ -18,20 +12,8 @@
     "party": "AfD"
   },
   {
-    "amt": "Minister für Bildung, Kultur und Wissenschaft (gleichzeitig: Zweiter Stellvertreter des Ministerpräsidenten)",
-    "name": "Martin Reichardt",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Martin_Reichardt.jpg/500px-Martin_Reichardt.jpg",
-    "party": "AfD"
-  },
-  {
-    "amt": "Minister für Landwirtschaft und Umwelt",
-    "name": "Michael Beleites",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/MichaelBeleites-1053.jpg/500px-MichaelBeleites-1053.jpg",
-    "party": "parteilos"
-  },
-  {
-    "amt": "Minister für Justiz",
-    "name": "Bennet Brämer",
+    "amt": "Minister für Familie, Gesundheit und Soziales",
+    "name": "Gordon Köhler",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
     "party": "AfD"
   },
@@ -42,8 +24,14 @@
     "party": "parteilos"
   },
   {
-    "amt": "Minister für Familie, Gesundheit und Soziales",
-    "name": "Gordon Köhler",
+    "amt": "Minister für Inneres und Heimat (gleichzeitig: Erster Stellvertreter des Ministerpräsidenten)",
+    "name": "Matthias Büttner",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Matthias_B%C3%BCttner_AfD.jpg/500px-Matthias_B%C3%BCttner_AfD.jpg",
+    "party": "AfD"
+  },
+  {
+    "amt": "Minister für Justiz",
+    "name": "Bennet Brämer",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
     "party": "AfD"
   },
@@ -51,6 +39,18 @@
     "amt": "Minister für Landesentwicklung, Energie und Digitales",
     "name": "René Meiß",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
+    "party": "AfD"
+  },
+  {
+    "amt": "Minister für Landwirtschaft und Umwelt",
+    "name": "Michael Beleites",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/MichaelBeleites-1053.jpg/500px-MichaelBeleites-1053.jpg",
+    "party": "parteilos"
+  },
+  {
+    "amt": "Ministerpräsident, Staatskanzlei",
+    "name": "Ulrich Siegmund",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg/500px-%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg",
     "party": "AfD"
   }
 ]

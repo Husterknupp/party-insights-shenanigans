@@ -1,20 +1,26 @@
 [
   {
-    "amt": "Ministerpräsident, Staatskanzlei",
-    "name": "Hendrik Wüst",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Inauguration_of_the_LUNA_Analog_Facility-4541_%28cropped%29.jpg/500px-Inauguration_of_the_LUNA_Analog_Facility-4541_%28cropped%29.jpg",
+    "amt": "Arbeit, Gesundheit und Soziales",
+    "name": "Karl-Josef Laumann",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93038.jpg/500px-2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93038.jpg",
     "party": "CDU"
   },
   {
-    "amt": "Wirtschaft, Industrie, Klimaschutz und Energie (gleichzeitig: Stellvertreterin des Ministerpräsidenten)",
-    "name": "Mona Neubaur",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2022-08-29-Mona_Neubaur-hart_aber_fair-9989.jpg/500px-2022-08-29-Mona_Neubaur-hart_aber_fair-9989.jpg",
-    "party": "Bündnis 90/Die Grünen"
+    "amt": "Bundes- und Europaangelegenheiten, Internationales sowie Medien in der Staatskanzlei, Chef der Staatskanzlei",
+    "name": "Nathanael Liminski",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/MKr350463_Nathanael_Liminski_%282024%29.jpg/500px-MKr350463_Nathanael_Liminski_%282024%29.jpg",
+    "party": "CDU"
   },
   {
     "amt": "Finanzen",
     "name": "Marcus Optendrenk",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/MarcusOptendrenk_CDU-Politiker_%28cropped%29.jpg/500px-MarcusOptendrenk_CDU-Politiker_%28cropped%29.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Heimat, Kommunales, Bau und Digitalisierung",
+    "name": "Ina Scharrenbach",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93039.jpg/500px-2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93039.jpg",
     "party": "CDU"
   },
   {
@@ -24,16 +30,34 @@
     "party": "CDU"
   },
   {
-    "amt": "Arbeit, Gesundheit und Soziales",
-    "name": "Karl-Josef Laumann",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93038.jpg/500px-2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93038.jpg",
-    "party": "CDU"
-  },
-  {
     "amt": "Justiz",
     "name": "Benjamin Limbach",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Benjamin_Limbach.2025.jpg/500px-Benjamin_Limbach.2025.jpg",
     "party": "Bündnis 90/Die Grünen"
+  },
+  {
+    "amt": "Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration",
+    "name": "Verena Schäffer",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Verena_Sch%C3%A4ffer_2021.jpg/500px-Verena_Sch%C3%A4ffer_2021.jpg",
+    "party": "Bündnis 90/Die Grünen"
+  },
+  {
+    "amt": "Kultur und Wissenschaft",
+    "name": "Ina Brandes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Pressetermin_zum_Start_des_E-Tarifs_eezy.nrw-7593.jpg/500px-Pressetermin_zum_Start_des_E-Tarifs_eezy.nrw-7593.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Landwirtschaft und Verbraucherschutz",
+    "name": "Silke Gorißen",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Verleihung_des_Staatspreises_des_Landes_Nordrhein-Westfalen_an_Angela_Merkel-1857.jpg/500px-Verleihung_des_Staatspreises_des_Landes_Nordrhein-Westfalen_an_Angela_Merkel-1857.jpg",
+    "party": "CDU"
+  },
+  {
+    "amt": "Ministerpräsident, Staatskanzlei",
+    "name": "Hendrik Wüst",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Inauguration_of_the_LUNA_Analog_Facility-4541_%28cropped%29.jpg/500px-Inauguration_of_the_LUNA_Analog_Facility-4541_%28cropped%29.jpg",
+    "party": "CDU"
   },
   {
     "amt": "Schule und Bildung",
@@ -48,33 +72,9 @@
     "party": "Bündnis 90/Die Grünen"
   },
   {
-    "amt": "Landwirtschaft und Verbraucherschutz",
-    "name": "Silke Gorißen",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Verleihung_des_Staatspreises_des_Landes_Nordrhein-Westfalen_an_Angela_Merkel-1857.jpg/500px-Verleihung_des_Staatspreises_des_Landes_Nordrhein-Westfalen_an_Angela_Merkel-1857.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration",
-    "name": "Verena Schäffer",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Verena_Sch%C3%A4ffer_2021.jpg/500px-Verena_Sch%C3%A4ffer_2021.jpg",
+    "amt": "Wirtschaft, Industrie, Klimaschutz und Energie (gleichzeitig: Stellvertreterin des Ministerpräsidenten)",
+    "name": "Mona Neubaur",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2022-08-29-Mona_Neubaur-hart_aber_fair-9989.jpg/500px-2022-08-29-Mona_Neubaur-hart_aber_fair-9989.jpg",
     "party": "Bündnis 90/Die Grünen"
-  },
-  {
-    "amt": "Heimat, Kommunales, Bau und Digitalisierung",
-    "name": "Ina Scharrenbach",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93039.jpg/500px-2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93039.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Kultur und Wissenschaft",
-    "name": "Ina Brandes",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Pressetermin_zum_Start_des_E-Tarifs_eezy.nrw-7593.jpg/500px-Pressetermin_zum_Start_des_E-Tarifs_eezy.nrw-7593.jpg",
-    "party": "CDU"
-  },
-  {
-    "amt": "Bundes- und Europaangelegenheiten, Internationales sowie Medien in der Staatskanzlei, Chef der Staatskanzlei",
-    "name": "Nathanael Liminski",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/MKr350463_Nathanael_Liminski_%282024%29.jpg/500px-MKr350463_Nathanael_Liminski_%282024%29.jpg",
-    "party": "CDU"
   }
 ]

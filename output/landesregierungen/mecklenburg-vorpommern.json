@@ -1,5 +1,41 @@
 [
   {
+    "amt": "Bildung, Kindertagesförderung, Kultur und Sport",
+    "name": "Stefanie Drese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Portrait_Stefanie_Drese%2C_2022.jpg/500px-Portrait_Stefanie_Drese%2C_2022.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Digitalisierung, Bundes- und Europaangelegenheiten in der Staatskanzlei, Chef der Staatskanzlei",
+    "name": "Heiko Geue",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Finanzen",
+    "name": "Carola Voß",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Silver_-_replace_this_image_female.svg/500px-Silver_-_replace_this_image_female.svg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Inneres, Kommunales und Bau",
+    "name": "Christian Pegel",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/18-05-2017-Christian_Pegel-JonasR.jpg/500px-18-05-2017-Christian_Pegel-JonasR.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Justiz und Integration",
+    "name": "Michael Noetzel",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Michael_Noetzel_%2851039642716%29_%28cropped%29.jpg/500px-Michael_Noetzel_%2851039642716%29_%28cropped%29.jpg",
+    "party": "Die Linke"
+  },
+  {
+    "amt": "Landwirtschaft, Landesentwicklung, Forst und Verbraucherschutz",
+    "name": "Till Backhaus",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Till_Backhaus_-_2017_%28cropped%29.jpg/500px-Till_Backhaus_-_2017_%28cropped%29.jpg",
+    "party": "SPD"
+  },
+  {
     "amt": "Ministerpräsidentin, Staatskanzlei",
     "name": "Manuela Schwesig",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Visita_-_Manuela_Schwesig_e_comitiva_%2854003160965%29_%28cropped%29.jpg/500px-Visita_-_Manuela_Schwesig_e_comitiva_%2854003160965%29_%28cropped%29.jpg",
@@ -18,45 +54,9 @@
     "party": "Grüne"
   },
   {
-    "amt": "Inneres, Kommunales und Bau",
-    "name": "Christian Pegel",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/18-05-2017-Christian_Pegel-JonasR.jpg/500px-18-05-2017-Christian_Pegel-JonasR.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Justiz und Integration",
-    "name": "Michael Noetzel",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Michael_Noetzel_%2851039642716%29_%28cropped%29.jpg/500px-Michael_Noetzel_%2851039642716%29_%28cropped%29.jpg",
-    "party": "Die Linke"
-  },
-  {
-    "amt": "Finanzen",
-    "name": "Carola Voß",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Silver_-_replace_this_image_female.svg/500px-Silver_-_replace_this_image_female.svg",
-    "party": "SPD"
-  },
-  {
     "amt": "Wirtschaft, Tourismus, Wissenschaft und Forschung",
     "name": "Wolfgang Blank",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
     "party": "parteilos"
-  },
-  {
-    "amt": "Landwirtschaft, Landesentwicklung, Forst und Verbraucherschutz",
-    "name": "Till Backhaus",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Till_Backhaus_-_2017_%28cropped%29.jpg/500px-Till_Backhaus_-_2017_%28cropped%29.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Bildung, Kindertagesförderung, Kultur und Sport",
-    "name": "Stefanie Drese",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Portrait_Stefanie_Drese%2C_2022.jpg/500px-Portrait_Stefanie_Drese%2C_2022.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Digitalisierung, Bundes- und Europaangelegenheiten in der Staatskanzlei, Chef der Staatskanzlei",
-    "name": "Heiko Geue",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Silver_-_replace_this_image_male.svg/500px-Silver_-_replace_this_image_male.svg",
-    "party": "SPD"
   }
 ]

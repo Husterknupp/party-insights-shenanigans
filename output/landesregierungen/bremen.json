@@ -6,39 +6,15 @@
     "party": "SPD"
   },
   {
-    "amt": "Stellvertreter des Präsidenten des Senats und Bürgermeister, Senator für Finanzen",
-    "name": "Björn Fecker",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fecker%2C_Bj%C3%B6rn-1.jpg/500px-Fecker%2C_Bj%C3%B6rn-1.jpg",
-    "party": "Grüne"
-  },
-  {
-    "amt": "Senator(in) für Kinder und Bildung",
-    "name": "Mark Rackles",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mark_Rackles_%288263484933%29.jpg/500px-Mark_Rackles_%288263484933%29.jpg",
-    "party": "SPD"
-  },
-  {
-    "amt": "Senatorin für Gesundheit, Frauen und Verbraucherschutz",
-    "name": "Claudia Bernhard",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Claudia_Bernhard-4714.jpg/500px-Claudia_Bernhard-4714.jpg",
-    "party": "Linke"
-  },
-  {
     "amt": "Senator(in) für Inneres und Sport",
     "name": "Eva Högl",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Eva_H%C3%B6gl_%282026%29.jpg/500px-Eva_H%C3%B6gl_%282026%29.jpg",
     "party": "SPD"
   },
   {
-    "amt": "Senatorin für Umwelt, Klima und Wissenschaft",
-    "name": "Henrike Müller",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fecker%2C_Bj%C3%B6rn-1.jpg/500px-Fecker%2C_Bj%C3%B6rn-1.jpg",
-    "party": "Grüne"
-  },
-  {
-    "amt": "Senatorin für Justiz und Verfassung (gleichzeitig: Senatorin für Arbeit, Soziales, Jugend und Integration)",
-    "name": "Claudia Schilling",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Schilling%2C_Claudia-1.jpg/500px-Schilling%2C_Claudia-1.jpg",
+    "amt": "Senator(in) für Kinder und Bildung",
+    "name": "Mark Rackles",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mark_Rackles_%288263484933%29.jpg/500px-Mark_Rackles_%288263484933%29.jpg",
     "party": "SPD"
   },
   {
@@ -48,9 +24,33 @@
     "party": "SPD"
   },
   {
+    "amt": "Senatorin für Gesundheit, Frauen und Verbraucherschutz",
+    "name": "Claudia Bernhard",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Claudia_Bernhard-4714.jpg/500px-Claudia_Bernhard-4714.jpg",
+    "party": "Linke"
+  },
+  {
+    "amt": "Senatorin für Justiz und Verfassung (gleichzeitig: Senatorin für Arbeit, Soziales, Jugend und Integration)",
+    "name": "Claudia Schilling",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Schilling%2C_Claudia-1.jpg/500px-Schilling%2C_Claudia-1.jpg",
+    "party": "SPD"
+  },
+  {
+    "amt": "Senatorin für Umwelt, Klima und Wissenschaft",
+    "name": "Henrike Müller",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fecker%2C_Bj%C3%B6rn-1.jpg/500px-Fecker%2C_Bj%C3%B6rn-1.jpg",
+    "party": "Grüne"
+  },
+  {
     "amt": "Senatorin für Wirtschaft, Häfen und Transformation",
     "name": "Kristina Vogt",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2023-05-14_Wahlabend_Bremen_by_Sandro_Halank%E2%80%93112.jpg/500px-2023-05-14_Wahlabend_Bremen_by_Sandro_Halank%E2%80%93112.jpg",
     "party": "Linke"
+  },
+  {
+    "amt": "Stellvertreter des Präsidenten des Senats und Bürgermeister, Senator für Finanzen",
+    "name": "Björn Fecker",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fecker%2C_Bj%C3%B6rn-1.jpg/500px-Fecker%2C_Bj%C3%B6rn-1.jpg",
+    "party": "Grüne"
   }
 ]
