@@ -207,16 +207,28 @@ let fetchAndPrepareTableData = async bundesland => {
   (cabinetName, cells)
 }
 
+/**
+  Sorts by `amt` (same as bundesregierung.js).
+
+  Rationale: Without sorting, the output follows the row order of the Wikipedia table.
+   Wikipedia editors move rows around without changing any data, which then shows up
+   as a diff in `output/` (see PR #94).
+ */
+let sortPoliticians = (politicians: array<politician>): array<politician> => {
+  politicians->Array.toSorted((a, b) => String.localeCompare(a.amt, b.amt))
+}
+
 let _extract = async (bundesland: ministerpraesident) => {
   let (cabinetName, cells) = await fetchAndPrepareTableData(bundesland)
 
   let amtSearch = ["amt", "ressort"]
   let amtColumn = getAllCellsOfFirstColumnWithHeaderLike(cells, amtSearch)
 
-  let result = switch amtColumn->Array.length {
+  let politicians = switch amtColumn->Array.length {
   | length if length > 0 => extractPoliticians(amtColumn, cells, bundesland)
   | _ => Error.panic(`Found no cells for headers ${amtSearch->Array.join(", ")}`)
   }
+  let result = sortPoliticians(politicians)
 
   Console.log(`found ${result->Array.length->Int.toString} politicians\n`)
 
