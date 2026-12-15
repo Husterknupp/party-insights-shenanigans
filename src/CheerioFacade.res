@@ -198,11 +198,6 @@ let getNextAll: (queriedCheerio, option<string>) => queriedCheerio = (element, m
 let getFirst: queriedCheerio => queriedCheerio = element => {
   element["first"]()
 }
-/**
-  Inner HTML (without the element's own tag) of the first element of the selection.
-
-  Returns `None` if the selection is empty (cheerio returns `null` then).
- */
 let getHtml: queriedCheerio => option<string> = queriedCheerio => {
   queriedCheerio["html"]()->Nullable.toOption
 }
